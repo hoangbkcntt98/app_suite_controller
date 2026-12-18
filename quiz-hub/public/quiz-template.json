@@ -1,0 +1,24 @@
+[
+  {
+    "topic": "AWS",
+    "level": "Cloud Practitioner",
+    "type": "single",
+    "question": "Dịch vụ AWS nào dùng để lưu trữ đối tượng?",
+    "answers": [
+      { "text": "Amazon S3", "correct": true, "note": "S3 lưu dữ liệu dưới dạng đối tượng trong bucket." },
+      { "text": "Amazon EC2", "correct": false, "note": "EC2 cung cấp máy chủ ảo." },
+      { "text": "Amazon RDS", "correct": false, "note": "RDS cung cấp cơ sở dữ liệu quan hệ được quản lý." }
+    ]
+  },
+  {
+    "topic": "AWS",
+    "level": "Solutions Architect – Professional",
+    "type": "multiple",
+    "question": "Chọn các dịch vụ hỗ trợ lưu trữ tệp dùng chung.",
+    "answers": [
+      { "text": "Amazon EFS", "correct": true, "note": "EFS cung cấp hệ thống tệp NFS." },
+      { "text": "Amazon CloudWatch", "correct": false, "note": "CloudWatch dùng để giám sát." },
+      { "text": "Amazon FSx", "correct": true, "note": "FSx cung cấp các hệ thống tệp được quản lý." }
+    ]
+  }
+]
